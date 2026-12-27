@@ -1,10 +1,10 @@
 [
     {
         "title": "Learning request library",
-        "completed": false
+        "completed": true
     },
     {
         "title": "Learn linear Algebra and Calculus 2",
-        "completed": false
+        "completed": true
     }
 ]
